@@ -1,0 +1,12 @@
+{
+  "product": "S2A_MSIL2A_20240503T052651_N0510_R105_T43QCA_20240503T093150.SAFE",
+  "acquired": "2024-05-03T05:43:59.190000Z",
+  "sources": {
+    "B04": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/Q/CA/2024/5/S2A_43QCA_20240503_0_L2A/B04.tif",
+    "B03": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/Q/CA/2024/5/S2A_43QCA_20240503_0_L2A/B03.tif",
+    "B02": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/Q/CA/2024/5/S2A_43QCA_20240503_0_L2A/B02.tif"
+  },
+  "processing": "B04/B03/B02, native 10 m EPSG:32643 grid. Earth Search BOA offset already applied. DN x 0.0001; display clip 0 to 0.30, power 1/1.6, round to byte. Alpha zero for Phase 2 exclusions or any zero channel. Display only.",
+  "attribution": "Contains modified Copernicus Sentinel data (2024)",
+  "valid_pixels": 1323784
+}

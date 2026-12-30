@@ -1,0 +1,15 @@
+name: lake10-final
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy=2.4.6
+  - libblas=*=*openblas
+  - gdal=3.12.3
+  - rasterio=1.4.4
+  - pip
+  - pip:
+      - Pillow==13.0.0
+      - shapely==2.2.0
+      - streamlit==1.69.0

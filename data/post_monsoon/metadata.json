@@ -1,0 +1,47 @@
+{
+  "location": "Khadakwasla Reservoir, Pune, Maharashtra, India",
+  "attribution": "Contains modified Copernicus Sentinel data (2024)",
+  "sensor": "Sentinel-2A MSI Level-2A",
+  "season": "post_monsoon",
+  "acquired_utc": "2024-11-19T05:43:56.064000Z",
+  "product": "S2A_MSIL2A_20241119T053111_N0511_R105_T43QCA_20241119T084151.SAFE",
+  "stac_item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_43QCA_20241119_0_L2A",
+  "sources": {
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/Q/CA/2024/11/S2A_43QCA_20241119_0_L2A/B03.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/Q/CA/2024/11/S2A_43QCA_20241119_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/Q/CA/2024/11/S2A_43QCA_20241119_0_L2A/SCL.tif"
+  },
+  "tile_cloud_percent": 7e-05,
+  "crs": "EPSG:32643",
+  "bounds_wsen_m": [
+    355000,
+    2032200,
+    371000,
+    2040600
+  ],
+  "bounds_wsen_lon_lat": [
+    73.6268753372291,
+    18.374797159628976,
+    73.77890109649609,
+    18.45173284811382
+  ],
+  "resolution_m": 10,
+  "width": 1600,
+  "height": 840,
+  "nodata": 0,
+  "preprocessing": "Native B03 green and B08 NIR uint16 windows. BOA offset already applied by provider. Scale 0.0001. Lossless DEFLATE. No spectral resampling.",
+  "masking": "20 m SCL repeated nearest-neighbour to 10 m. Keep only classes 4,5,6 and nonzero bands on BOTH dates. Other pixels set to zero in both bands.",
+  "cloud_pixels_10m": 4,
+  "shadow_pixels_10m": 0,
+  "zero_band_pixels": 0,
+  "scl_counts_10m": {
+    "2": 3544,
+    "4": 705336,
+    "5": 510112,
+    "6": 111356,
+    "7": 13648,
+    "8": 4
+  },
+  "valid_before_intersection": 1326804,
+  "common_valid_pixels": 1323784
+}

@@ -1,0 +1,7 @@
+# Direct runtime versions. Use environment.yml so Conda supplies GDAL and Rasterio.
+numpy==2.4.6
+gdal==3.12.3
+rasterio==1.4.4
+Pillow==13.0.0
+shapely==2.2.0
+streamlit==1.69.0

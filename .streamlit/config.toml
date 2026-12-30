@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#1262b5"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eff6fc"
+textColor = "#142f4c"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+
+port = 8510
+headless = true
